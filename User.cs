@@ -15,4 +15,9 @@ class User
     }
     public User() :
     this ("Umar Osmanov", "Umar@com", "ssspuoijnklnj") {}
+
+    public void Say(string msg) =>
+    System.Console.WriteLine($"{Username} : {msg}");
+    
+    public override string ToString() => $"Username: {Username}\nEmail: {Email}\n";
 }
